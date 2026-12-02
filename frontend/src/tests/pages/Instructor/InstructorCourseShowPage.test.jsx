@@ -1630,6 +1630,7 @@ describe("InstructorCourseShowPage tests", () => {
       );
       expect(tab.parentElement).toHaveClass("pt-2");
       expect(tab).toHaveTextContent("Audit CATME Teammaker CSV Download");
+      expect(tab).toHaveTextContent("Download CSV Roster in CATME format");
     });
 
     test("is hidden when the ENABLE_CATME option is disabled", async () => {
